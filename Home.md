@@ -1,1 +1,1 @@
-Welcome to the crypto wiki!
+You can find the JCrypTool wiki in our **Core** repository at [[https://github.com/jcryptool/core/wiki|https://github.com/jcryptool/core/wiki]].
