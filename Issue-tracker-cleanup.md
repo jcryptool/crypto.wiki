@@ -8,7 +8,7 @@ Im Detail schreibe ich diese ähnliche-Issues-Themenkomplexe mal runter. Das ist
 
 ## Umstellung von Actions
 
-Mehrere Issues widmen sich der **Umstellung** von Actions (eclipse-API, deprecation) auf Commands. Davon wurde schon vieles erledigt, man müsste es noch einmal JCT-weit überprüfen
+Mehrere Issues widmen sich der Umstellung von Actions (eclipse-API, deprecation) auf Commands. Davon wurde schon vieles erledigt, man müsste es noch einmal JCT-weit überprüfen (oder, @dschadow ?)
 
 Issues/core
 - https://github.com/jcryptool/core/issues/79 
