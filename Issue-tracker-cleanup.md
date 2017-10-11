@@ -1,4 +1,4 @@
-#Issue tracker cleanup (crypto and core)
+# Issue tracker cleanup (crypto and core)
 
 Ich habe den Issuetracker durchforstet und mir in den allermeisten Fällen auch anhand der neuesten Version angesehen ob das Problem noch besteht und wenn ja, was wir mit dem Issue machen. Sehr viele Issues ähneln sich. Ich habe deshalb viele Issues die schon sehr alt waren geschlossen, aber deren Nummern und Titel gemerkt um sie hier einmal zusammenzufassen, so dass sie auf einen Schlag oder zumindest konzentriert erledigt oder verworfen werden können.
 
