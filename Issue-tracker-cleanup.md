@@ -60,6 +60,14 @@ __-> review and close if you think these issues are obsolete, or comment, re-rai
 - Shamir's Secret Sharing: UI Changes #44 https://github.com/jcryptool/crypto/issues/44
 - Sudoku-Solver: UI Changes #47 https://github.com/jcryptool/crypto/issues/47
 
+## Interessante Sachen
+
+Ich habe das Feature der sog. "Spickzettel" in unserer RCP bisher noch gar nicht wahrgenommen. Ich bin darauf bei https://github.com/jcryptool/crypto/issues/8 gestoßen. So sieht das bisher einzige Cheatsheet aus, das JCT hat - ich finde das hat Potential für ansprechende Schritt-für-Schritt-Anleitungen.
+
+![Aufruf: Hilfe -> Spickzettel](https://files.gitter.im/dschadow/jcryptool/KepS/image.png)
+
+Aufruf: Hilfe -> Spickzettel
+
 ## Fazit
 
 Das soll als Anfang dienen, im Issuetracker mal Ordnung zu schaffen. Ich würde in Zukunft gern Priortätslabels o.ä. sehen wollen, und immer mal ein aktuelles neues, oder ein gefixted, kommentiertes und geschlossenes Issue :) Man könnte ja diese Wikiseite etwas zum Strukturieren des Efforts nutzen.
